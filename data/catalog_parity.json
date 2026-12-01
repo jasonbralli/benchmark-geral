@@ -18,10 +18,10 @@
       "missing": [],
       "free_mismatch": [],
       "extra": [],
-      "live_total": 405,
-      "shown_total": 3,
-      "live_free_total": 3,
-      "shown_free_total": 3
+      "live_total": 409,
+      "shown_total": 2,
+      "live_free_total": 2,
+      "shown_free_total": 2
     },
     "nvidia": {
       "missing": [],

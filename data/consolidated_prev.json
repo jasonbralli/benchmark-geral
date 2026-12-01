@@ -1,7 +1,7 @@
 {
-  "ranked_count": 1154,
-  "non_ranked_count": 17,
-  "total": 1171,
+  "ranked_count": 1149,
+  "non_ranked_count": 21,
+  "total": 1170,
   "by_provider": {
     "anthropic": 18,
     "openrouter": 471,
@@ -11,9 +11,9 @@
     "huggingface": 105,
     "nvidia": 34,
     "novita": 48,
-    "nous": 3,
+    "nous": 2,
     "custom:http://localhost:8080/v1#aff94a1a7f730464": 1,
     "custom:http://localhost:8080/v1#0cc5b105957b5986": 1
   },
-  "captured_at": "2026-11-30T10:38:43.736585+00:00"
+  "captured_at": "2026-12-01T10:36:11.098354+00:00"
 }
