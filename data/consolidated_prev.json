@@ -1,19 +1,19 @@
 {
-  "ranked_count": 1149,
-  "non_ranked_count": 21,
-  "total": 1170,
+  "ranked_count": 1142,
+  "non_ranked_count": 19,
+  "total": 1161,
   "by_provider": {
-    "anthropic": 18,
-    "openrouter": 471,
+    "anthropic": 17,
+    "openrouter": 464,
     "gemini": 20,
     "copilot-acp": 17,
     "kilocode": 453,
-    "huggingface": 105,
+    "huggingface": 104,
     "nvidia": 34,
     "novita": 48,
     "nous": 2,
     "custom:http://localhost:8080/v1#aff94a1a7f730464": 1,
     "custom:http://localhost:8080/v1#0cc5b105957b5986": 1
   },
-  "captured_at": "2026-12-01T10:36:11.098354+00:00"
+  "captured_at": "2026-12-02T10:36:18.328138+00:00"
 }
