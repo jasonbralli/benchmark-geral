@@ -1,7 +1,7 @@
 {
   "missing": 0,
   "free_mismatch": 0,
-  "extra": 6,
+  "extra": 7,
   "by_provider": {
     "kilocode": {
       "missing": [],
@@ -9,18 +9,20 @@
       "extra": [
         "google/gemini-3-pro-preview"
       ],
-      "live_total": 455,
-      "shown_total": 448,
-      "live_free_total": 14,
-      "shown_free_total": 14
+      "live_total": 458,
+      "shown_total": 451,
+      "live_free_total": 15,
+      "shown_free_total": 15
     },
     "nous": {
       "missing": [],
       "free_mismatch": [],
-      "extra": [],
-      "live_total": 408,
+      "extra": [
+        "upstage/solar-mini4"
+      ],
+      "live_total": 411,
       "shown_total": 2,
-      "live_free_total": 2,
+      "live_free_total": 1,
       "shown_free_total": 2
     },
     "nvidia": {
@@ -33,10 +35,10 @@
         "z-ai/glm-5.2",
         "z-ai/glm-5.3"
       ],
-      "live_total": 30,
-      "shown_total": 34,
+      "live_total": 31,
+      "shown_total": 35,
       "live_free_total": 0,
-      "shown_free_total": 34
+      "shown_free_total": 35
     }
   }
 }
