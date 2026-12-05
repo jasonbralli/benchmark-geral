@@ -9,19 +9,19 @@
       "extra": [
         "google/gemini-3-pro-preview"
       ],
-      "live_total": 459,
-      "shown_total": 452,
-      "live_free_total": 15,
-      "shown_free_total": 15
+      "live_total": 461,
+      "shown_total": 454,
+      "live_free_total": 16,
+      "shown_free_total": 16
     },
     "nous": {
       "missing": [],
       "free_mismatch": [],
       "extra": [],
-      "live_total": 413,
-      "shown_total": 2,
-      "live_free_total": 2,
-      "shown_free_total": 2
+      "live_total": 411,
+      "shown_total": 3,
+      "live_free_total": 3,
+      "shown_free_total": 3
     },
     "nvidia": {
       "missing": [],
