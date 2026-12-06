@@ -9,8 +9,8 @@
       "extra": [
         "google/gemini-3-pro-preview"
       ],
-      "live_total": 461,
-      "shown_total": 454,
+      "live_total": 453,
+      "shown_total": 446,
       "live_free_total": 16,
       "shown_free_total": 16
     },
@@ -18,10 +18,10 @@
       "missing": [],
       "free_mismatch": [],
       "extra": [],
-      "live_total": 411,
-      "shown_total": 3,
-      "live_free_total": 3,
-      "shown_free_total": 3
+      "live_total": 403,
+      "shown_total": 2,
+      "live_free_total": 2,
+      "shown_free_total": 2
     },
     "nvidia": {
       "missing": [],
@@ -33,10 +33,10 @@
         "z-ai/glm-5.2",
         "z-ai/glm-5.3"
       ],
-      "live_total": 31,
-      "shown_total": 35,
+      "live_total": 32,
+      "shown_total": 36,
       "live_free_total": 0,
-      "shown_free_total": 35
+      "shown_free_total": 36
     }
   }
 }
