@@ -398,8 +398,10 @@ def main(argv=None) -> int:
     # 14:05) → UnicodeDecodeError 0xe3 → "pytest falhou: None". `py` = PSF
     # Python Manager, launcher real com pytest.
     gate_exe = _resolve_gate_exe()
+    basetemp = ROOT / ".pytest_basetemp"
+    basetemp.mkdir(parents=True, exist_ok=True)
     res = subprocess.run(
-        [gate_exe, "-m", "pytest", "-q"],
+        [gate_exe, "-m", "pytest", "-q", "--basetemp", str(basetemp)],
         cwd=ROOT,
         capture_output=True,
         text=True,
