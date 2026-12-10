@@ -1,7 +1,7 @@
 {
   "missing": 0,
   "free_mismatch": 0,
-  "extra": 7,
+  "extra": 6,
   "by_provider": {
     "kilocode": {
       "missing": [],
@@ -11,19 +11,17 @@
       ],
       "live_total": 467,
       "shown_total": 460,
-      "live_free_total": 17,
-      "shown_free_total": 17
+      "live_free_total": 16,
+      "shown_free_total": 16
     },
     "nous": {
       "missing": [],
       "free_mismatch": [],
-      "extra": [
-        "stealth/tinsel-alpha"
-      ],
+      "extra": [],
       "live_total": 413,
-      "shown_total": 2,
+      "shown_total": 1,
       "live_free_total": 1,
-      "shown_free_total": 2
+      "shown_free_total": 1
     },
     "nvidia": {
       "missing": [],
