@@ -1,15 +1,19 @@
 {
   "missing": 0,
   "free_mismatch": 0,
-  "extra": 6,
+  "extra": 10,
   "by_provider": {
     "kilocode": {
       "missing": [],
       "free_mismatch": [],
       "extra": [
+        "anthropic/claude-fable-5.2-fast",
+        "anthropic/claude-opus-4.8-fast",
+        "anthropic/claude-opus-5-fast",
+        "anthropic/claude-opus-5.5-fast",
         "google/gemini-3-pro-preview"
       ],
-      "live_total": 459,
+      "live_total": 455,
       "shown_total": 453,
       "live_free_total": 15,
       "shown_free_total": 16
@@ -18,7 +22,7 @@
       "missing": [],
       "free_mismatch": [],
       "extra": [],
-      "live_total": 411,
+      "live_total": 412,
       "shown_total": 1,
       "live_free_total": 1,
       "shown_free_total": 1
