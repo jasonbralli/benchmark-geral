@@ -1,18 +1,23 @@
 {
   "missing": 0,
   "free_mismatch": 0,
-  "extra": 6,
+  "extra": 11,
   "by_provider": {
     "kilocode": {
       "missing": [],
       "free_mismatch": [],
       "extra": [
-        "google/gemini-3-pro-preview"
+        "deepseek/deepseek-v4.1-flash-1214-fast",
+        "deepseek/deepseek-v4.1-flash-1214:tee",
+        "google/gemini-3-pro-preview",
+        "mistralai/mistral-5-flash",
+        "mistralai/mistral-5-nano",
+        "~recursive/flint-latest"
       ],
       "live_total": 460,
-      "shown_total": 454,
+      "shown_total": 457,
       "live_free_total": 18,
-      "shown_free_total": 18
+      "shown_free_total": 19
     },
     "nous": {
       "missing": [],
