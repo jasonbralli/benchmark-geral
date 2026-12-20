@@ -9,8 +9,8 @@
       "extra": [
         "google/gemini-3-pro-preview"
       ],
-      "live_total": 469,
-      "shown_total": 463,
+      "live_total": 466,
+      "shown_total": 460,
       "live_free_total": 18,
       "shown_free_total": 18
     },
@@ -18,7 +18,7 @@
       "missing": [],
       "free_mismatch": [],
       "extra": [],
-      "live_total": 419,
+      "live_total": 420,
       "shown_total": 1,
       "live_free_total": 1,
       "shown_free_total": 1
