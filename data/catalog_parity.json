@@ -1,27 +1,24 @@
 {
   "missing": 0,
   "free_mismatch": 0,
-  "extra": 9,
+  "extra": 6,
   "by_provider": {
     "kilocode": {
       "missing": [],
       "free_mismatch": [],
       "extra": [
-        "anthropic/claude-mythos-5",
-        "anthropic/claude-mythos-5.1",
-        "anthropic/claude-mythos-5.2",
         "google/gemini-3-pro-preview"
       ],
-      "live_total": 462,
-      "shown_total": 459,
-      "live_free_total": 17,
-      "shown_free_total": 17
+      "live_total": 472,
+      "shown_total": 466,
+      "live_free_total": 18,
+      "shown_free_total": 18
     },
     "nous": {
       "missing": [],
       "free_mismatch": [],
       "extra": [],
-      "live_total": 421,
+      "live_total": 428,
       "shown_total": 1,
       "live_free_total": 1,
       "shown_free_total": 1
